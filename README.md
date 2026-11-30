@@ -15,7 +15,7 @@ https://t.me/+hu2FqT-zz2ExODA6
 
 ```json
 {
-  "name": "PCM miner 0.0.3b",
+  "name": "PCM miner 0.0.3d",
   "isFavorite": false,
   "items": [
     {
@@ -30,7 +30,7 @@ https://t.me/+hu2FqT-zz2ExODA6
         "algo": "pearlhash",
         "miner": "pcm-miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/trampk/pearl-cuda-miner/releases/download/v0.0.3b/pcm-miner-0.0.3b.tar.gz"
+        "install_url": "https://github.com/trampk/pearl-cuda-miner/releases/download/v0.0.3d/pcm-miner-0.0.3d.tar.gz"
       },
       "pool_geo": []
     }
@@ -80,3 +80,11 @@ Example:
 --vddoff -30
 
 --vddc 855
+
+RESERVE POOL:
+
+-o stratum+tcp://prl-eu.kryptex.network:7048 -u wallet.worker -o stratum+tcp://prl-us.kryptex.network:7048
+
+OR
+
+-o stratum+tcp://prl-eu.kryptex.network:7048 -u wallet1.worker -p x -o stratum+tcp://prl-us.kryptex.network:7048 -u wallet2.worker -p x
