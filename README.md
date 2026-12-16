@@ -1,6 +1,12 @@
 PCM miner
 
-CUDA miner for Pearl blockchain
+Dev Fee 1%
+
+Supported algorithms Nvidia:
+
+1. Pearl (default) -a pearl or --algo pearl or pearlhash in HiveOs 
+2. Quantus -a quantus or --algo quantus or quantus in HiveOs
+3. Neb -a neb or --algo neb or nebhash in HiveOs
 
 https://t.me/+hu2FqT-zz2ExODA6
 
@@ -15,7 +21,7 @@ https://t.me/+hu2FqT-zz2ExODA6
 
 ```json
 {
-  "name": "PCM miner 0.0.3d",
+  "name": "PCM miner 0.0.3g",
   "isFavorite": false,
   "items": [
     {
@@ -30,7 +36,7 @@ https://t.me/+hu2FqT-zz2ExODA6
         "algo": "pearlhash",
         "miner": "pcm-miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/trampk/pearl-cuda-miner/releases/download/v0.0.3d/pcm-miner-0.0.3d.tar.gz"
+        "install_url": "https://github.com/trampk/pearl-cuda-miner/releases/download/v0.0.3g/pcm-miner-0.0.3g.tar.gz"
       },
       "pool_geo": []
     }
