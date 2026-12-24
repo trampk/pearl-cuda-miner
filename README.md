@@ -21,7 +21,7 @@ https://t.me/+hu2FqT-zz2ExODA6
 
 ```json
 {
-  "name": "PCM miner 0.0.3g",
+  "name": "PCM miner 0.0.3j",
   "isFavorite": false,
   "items": [
     {
@@ -36,7 +36,7 @@ https://t.me/+hu2FqT-zz2ExODA6
         "algo": "pearlhash",
         "miner": "pcm-miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/trampk/pearl-cuda-miner/releases/download/v0.0.3g/pcm-miner-0.0.3g.tar.gz"
+        "install_url": "https://github.com/trampk/pearl-cuda-miner/releases/download/v0.0.3j/pcm-miner-0.0.3j.tar.gz"
       },
       "pool_geo": []
     }
@@ -94,3 +94,17 @@ RESERVE POOL:
 OR
 
 -o stratum+tcp://prl-eu.kryptex.network:7048 -u wallet1.worker -p x -o stratum+tcp://prl-us.kryptex.network:7048 -u wallet2.worker -p x
+
+MMPOS (Thanks Mind163)
+
+MMPOS Arguments*
+
+pcm-miner --algo pearl -o stratum+tcp://%pool_server%:%pool_port% -u %user%
+
+Linux
+
+./pcm-miner --algo pearl -o stratum+tcp://prl-eu.kryptex.network:7048 -u wallet.worker
+
+SSL
+
+./pcm-miner --algo pearl -o stratum+ssl://prl-eu.kryptex.network:8048 -u wallet.worker
