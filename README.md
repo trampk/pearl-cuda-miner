@@ -36,7 +36,7 @@ https://t.me/+hu2FqT-zz2ExODA6
         "algo": "pearlhash",
         "miner": "pcm-miner",
         "template": "%WAL%.%WORKER_NAME%",
-        "install_url": "https://github.com/trampk/pearl-cuda-miner/releases/download/v0.0.3j/pcm-miner-0.0.3j.tar.gz"
+        "install_url": "https://github.com/trampk/pearl-cuda-miner/releases/download/v0.0.3k/pcm-miner-0.0.3k.tar.gz"
       },
       "pool_geo": []
     }
@@ -73,7 +73,7 @@ AUTOTUNE:
 
 --uv-reset 0,2,3 (tune reset for selected gpu)
 
-VOLTAGE (EXPERIMENALLY):
+VOLTAGE (EXPERIMENTALLY):
 
 --vddc (set the voltage mV)
 
